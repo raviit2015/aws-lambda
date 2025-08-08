@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaDemo", "LambdaDemo\LambdaDemo.csproj", "{728446AF-C2AD-4A7D-882F-5E1093843990}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JWT_Lambda", "JWT_Lambda\JWT_Lambda.csproj", "{FB0DED10-2901-414F-9BE8-386D7463E924}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "auth_lambda", "auth_lambda\auth_lambda.csproj", "{A5823539-7CE2-43BA-B225-343B0EF673ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{728446AF-C2AD-4A7D-882F-5E1093843990}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{728446AF-C2AD-4A7D-882F-5E1093843990}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{728446AF-C2AD-4A7D-882F-5E1093843990}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{728446AF-C2AD-4A7D-882F-5E1093843990}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB0DED10-2901-414F-9BE8-386D7463E924}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB0DED10-2901-414F-9BE8-386D7463E924}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB0DED10-2901-414F-9BE8-386D7463E924}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB0DED10-2901-414F-9BE8-386D7463E924}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5823539-7CE2-43BA-B225-343B0EF673ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5823539-7CE2-43BA-B225-343B0EF673ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5823539-7CE2-43BA-B225-343B0EF673ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5823539-7CE2-43BA-B225-343B0EF673ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

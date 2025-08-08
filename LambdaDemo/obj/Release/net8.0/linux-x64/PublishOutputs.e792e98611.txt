@@ -1,0 +1,7 @@
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\LambdaDemo.deps.json
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\LambdaDemo.runtimeconfig.json
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\LambdaDemo.pdb
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\Amazon.Lambda.APIGatewayEvents.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\LambdaDemo\bin\Release\net8.0\publish\LambdaDemo.dll

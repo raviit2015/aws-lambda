@@ -1,0 +1,14 @@
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\JWT_Lambda.deps.json
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\JWT_Lambda.runtimeconfig.json
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\JWT_Lambda.pdb
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Amazon.Lambda.APIGatewayEvents.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.IdentityModel.Logging.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\Microsoft.IdentityModel.Tokens.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\rsrivastav56\source\repos\LambdaDemo\JWT_Lambda\bin\Release\net8.0\publish\JWT_Lambda.dll
